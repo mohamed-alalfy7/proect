@@ -1,0 +1,266 @@
+body {
+    margin: 0%;
+}
+
+.main {
+    background-image: url(Background.jpg);
+    background-size: cover;
+    width: 1440;
+    height: 110vh;
+    opacity: 1;
+
+
+}
+
+.phone img {
+    width: 400px;
+    height: 650px;
+    opacity: 1;
+    left: 84px;
+
+    position: relative;
+    top: 130px;
+    left: 400px;
+}
+
+.text {
+    position: relative;
+    bottom: 430px;
+    right: 300px;
+}
+
+.text h2 {
+    font-family: inter;
+    font-weight: 500;
+    font-size: 60px;
+    line-height: 72px;
+    letter-spacing: 2px;
+}
+
+.text p {
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0%;
+
+}
+
+.button1 {
+    background-color: rgb(164, 102, 221);
+    width: 138;
+    height: 56;
+    opacity: 1;
+    gap: 8px;
+    padding-top: 16px;
+    padding-right: 24px;
+    padding-bottom: 16px;
+    padding-left: 24px;
+    border-radius: 8px;
+    border: 1px solid white;
+    color: white;
+}
+
+.button2 {
+    width: 179;
+    height: 56;
+    opacity: 1;
+    gap: 8px;
+    padding-top: 16px;
+    padding-right: 24px;
+    padding-bottom: 16px;
+    padding-left: 24px;
+    border-radius: 8px;
+    border: 1px solid white;
+    background-color: white;
+    color: rgb(164, 102, 221);
+}
+
+.logo1 {
+    width: 135px;
+    height: 40px;
+    position: relative;
+    bottom: 1000px;
+    left: 390px;
+    display: flex;
+    gap: 12px;
+}
+
+.contant {
+    position: relative;
+    bottom: 1030px;
+    right: 320px;
+    opacity: 5;
+}
+
+@media (max-width:600px) {
+    .contant {
+        display: none;
+    }
+}
+
+.contant b {
+    background-color: transparent;
+    border: 1px solid white;
+    padding: 8px;
+}
+
+.logo2 {
+    position: relative;
+    bottom: 1050px;
+    right: 550px;
+}
+
+.container img {
+    padding: 35px;
+}
+
+.text2 {
+    background-color: white;
+    position: relative;
+    top: 85px;
+}
+
+.text2 h1 {
+    font-family: inter;
+    font-weight: 500;
+    font-size: 60px;
+    line-height: 72px;
+    letter-spacing: 4px;
+
+}
+
+.text2 p {
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+.grid {
+    padding-top: 150px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.grid div {
+    padding: 25px;
+}
+
+.grid div h3 {
+    font-family: inter;
+    font-weight: 300;
+    font-style: bold;
+    font-size: 30px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.part3 img {
+    width: 112;
+    height: 100;
+    opacity: 0.3;
+    top: 64px;
+    left: 40px;
+    position: relative;
+    top: 80px;
+    left: -670px;
+}
+
+.part3 h2 {
+    font-family: inter;
+    font-weight: 300;
+    font-size: 52px;
+    line-height: 52px;
+    letter-spacing: 2px;
+    size: 48px;
+    position: relative;
+    right: 380px;
+    top: -15px;
+}
+
+.part3 p {
+    position: relative;
+    right: 380px;
+    top: -40px;
+}
+
+.border {
+    border: 1px solid white;
+    background-color: white;
+    background-size: cover;
+    width: 280px;
+    height: 250px;
+    top: 340px;
+    left: 320px;
+    gap: 32px;
+    border-radius: 8px;
+    padding: 32px;
+    position: absolute;
+    top: 50px;
+    left: -270px;
+
+
+
+}
+
+.border p {
+    padding: 8px;
+    position: relative;
+    left: 1px;
+    font-family: inter;
+    font-weight: 300;
+    font-style: unset;
+    font-size: 15px;
+    line-height: 38px;
+    letter-spacing: 0%;
+
+}
+
+.border img {
+    display: block;
+    position: relative;
+    left: -100px;
+    top: -13px;
+    opacity: 1;
+}
+
+.under {
+    position: relative;
+    bottom: 70px;
+    right: 50px;
+}
+
+.under h3 {
+    padding-bottom: 5px;
+    padding-top: 30px;
+}
+
+.under p {
+    opacity: .2;
+    font-size: small;
+    font-style: unset;
+    font-family: inter;
+}
+
+.copy {
+    position: relative;
+    bottom: 550px;
+    left: 435px;
+}
+
+.copy2 {
+    position: relative;
+    bottom: 550px;
+    left: 450px;
+}
+
+.menu {
+    width: 1000px;
+    height: 1px;
+    padding-top: 80px;
+    padding-right: 112px;
+    padding-bottom: 80px;
+    padding-left: 112px;
+    gap: 32px;
+    opacity: 1;
+
+}
